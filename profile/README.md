@@ -2,14 +2,16 @@
 
 好奇，也懶。做小工具讓方便的事更方便、實用的東西更實用。
 
-## [skill-hub](https://github.com/drwustudio/skill-hub)
+把需求理清楚，設計資料與流程，做成能實際使用的系統。
 
-Skill 越裝越多就忘了有哪些、哪個沒在用。一頁本機儀表板看清楚。
+- **AI Agent 團隊與自動化**：角色分工、多工分配、人工核准
+- **資料庫與系統整合**：會員／客戶管理系統（CRM）、前後台與第三方服務串接
+- **網站開發**：品牌網站、內容管理後台、SEO／GEO 與 AI 協助排名
 
-[![skill-hub 儀表板（示範資料）](https://raw.githubusercontent.com/drwustudio/skill-hub/main/docs/dashboard.png)](https://github.com/drwustudio/skill-hub)
+## [案例與開發過程](https://github.com/drwustudio/case-studies)
 
-## [creative-motion-development](https://github.com/drwustudio/creative-motion-development)
+## 開源小工具
 
-網站想「動起來」卻不知道有哪些做法、要花多少錢。這個 skill 幫你比較方案、列出工具與授權。
-
-覺得有用請按 Star，有問題歡迎到各作品頁開 Issue。
+- [skill-hub](https://github.com/drwustudio/skill-hub)：管理 Agent Skills 的本機儀表板
+- [prompt-pocket](https://github.com/drwustudio/prompt-pocket)：手機上收藏與取用圖片 prompt
+- [creative-motion-development](https://github.com/drwustudio/creative-motion-development)：網站動態與視覺的選型 skill
