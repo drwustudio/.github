@@ -1,14 +1,14 @@
 # drwustudio
 
-好奇，也懶。做小工具讓方便的事更方便、實用的東西更實用。
+好奇，也懶。<br>
+喜歡把重複的事變成自動的事，喜歡研究流程與數據。
 
-把需求理清楚，設計資料與流程，做成能實際使用的系統。
+## 專案
 
-- **AI Agent 團隊與自動化**：角色分工、多工分配、人工核准
-- **資料庫與系統整合**：會員／客戶管理系統（CRM）、前後台與第三方服務串接
-- **網站開發**：品牌網站、內容管理後台、SEO／GEO 與 AI 協助排名
-
-## [案例與開發過程](https://github.com/drwustudio/case-studies)
+- [AI Agent 團隊與自動化](https://github.com/drwustudio/case-studies/blob/main/01-ai-agent-team.md)
+- [會員／客戶管理系統（CRM）](https://github.com/drwustudio/case-studies/blob/main/02-member-crm.md)
+- [營運總覽與共用底層](https://github.com/drwustudio/case-studies/blob/main/03-operations-hub.md)
+- [品牌網站、內容後台與 SEO／GEO](https://github.com/drwustudio/case-studies/blob/main/04-brand-website.md)
 
 ## 開源小工具
 
